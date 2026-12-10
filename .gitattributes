@@ -1,0 +1,4 @@
+scripts/*.txt -text
+scripts/*.bat -text
+*.png binary
+*.ico binary

@@ -1,0 +1,1445 @@
+Износ (Percentage Used)	Wear (Percentage Used)
+Резервные блоки	Spare blocks
+Записано	Written
+Прочитано	Read
+Часов работы	Power-on hours
+Включений	Power cycles
+Некорректных выключений	Unsafe shutdowns
+Ошибок носителя	Media errors
+Здоровье (фактическая ёмкость)	Health (actual capacity)
+Циклы	Cycles
+Номинальная ёмкость	Nominal capacity
+Постоянный отказ (PF)	Permanent failure (PF)
+Давление памяти	Memory pressure
+Своп	Swap
+Сторонних	Third-party
+Перегрузок по току	Overcurrent events
+Жидкость	Liquid
+Расход батареи во сне	Battery drain during sleep
+Тепловое давление	Thermal pressure
+Сигнал	Signal
+Загрузка	Load
+Аптайм	Uptime
+Температура	Temperature
+Ток / мощность	Current / power
+Напряжение	Voltage
+Заряд	Charge
+Доступно	Available
+Используется	Used
+Задержка	Latency
+Температуры	Temperatures
+Все датчики	All sensors
+Связь	Connectivity
+Шум	Noise
+Сигнал/шум	Signal/noise
+Здоровье	Health
+функциональная проверка	functional check
+Сравнение до/после	Before/after comparison
+Снимки	Snapshots
+До	Before
+После	After
+Снимки сделаны на разных компьютерах	Snapshots come from different computers
+«{}» и «{}». Сравнение может быть бессмысленным.	"{}" and "{}". The comparison may be meaningless.
+Проблемы	Problems
+Исправлено	Fixed
+Появилось новых	New
+Стало хуже	Got worse
+Стало лучше	Got better
+Осталось как было	Unchanged
+Исправлено проблем: {}	Problems fixed: {}
+Появилось	Appeared
+Новых проблем: {}	New problems: {}
+Изменилась серьёзность	Severity changed
+{} - было «{}», стало «{}»	{} - was "{}", now "{}"
+Не изменилось	Not changed
+Изменения показателей	Changed readings
+Существенных изменений нет	No significant changes
+Между снимками не изменились ни проблемы, ни отслеживаемые показатели.	Neither problems nor tracked readings changed between the snapshots.
+Батарея и автономность	Battery and battery life
+Зарядка и порты	Charging and ports
+Зависания и перезагрузки	Freezes and restarts
+Работа программ	App stability
+Нагрев и шум	Heat and noise
+Скорость работы	Performance
+Сеть и Wi-Fi	Network and Wi-Fi
+Накопитель	Drive
+Вт	W
+Ответ на жалобу клиента	Answer to the customer's complaint
+Жалоба	Complaint
+Со слов клиента	As described by the customer
+Тема жалобы не распознана автоматически	Complaint topic was not recognized
+Смотрите вердикт по узлам и разделы отчёта; добавьте ключевые слова (батарея, зависает, греется, тормозит, Wi-Fi, не заряжается, диск).	See the verdict and the report sections. Add keywords: battery, freezes, hot, slow, Wi-Fi, not charging, drive.
+Зависаний и аварийных выключений не найдено.	No freezes or abnormal shutdowns found.
+Перегрева и троттлинга не обнаружено, в том числе под нагрузкой теста процессора.	No overheating or throttling found, including under CPU test load.
+Признаков, объясняющих медленную работу (нехватка памяти, диск, перегрев), не найдено.	No signs that explain slow performance (low memory, drive, overheating).
+Сеть в норме: потерь нет, сигнал Wi-Fi достаточный.	Network is fine: no packet loss, Wi-Fi signal is sufficient.
+Накопитель исправен.	The drive is healthy.
+не проверялось	not checked
+ошибок нет	no errors
+тест не завершён	test not finished
+ОШИБКИ	ERRORS
+падал	crashed
+Тест оперативной памяти	RAM test
+Тест процессора	CPU test
+Падали программы (30 дней)	App crashes (30 days)
+не найдено	none found
+Нехватка памяти	Low memory
+система сама закрывала программы	the system closed apps by itself
+оперативная память	RAM
+процессор	CPU
+Причина - {}: тест нашёл ошибки	Cause: {}, the test found errors
+Сбои железа вызывают случайные вылеты любых программ. Переустановка системы не поможет.	Hardware faults cause random crashes in any app. Reinstalling the system will not help.
+Память и процессор тесты прошли. Если вылеты случайные и в разных программах, прогоните глубокий тест.	Memory and CPU passed the tests. If crashes are random and in different apps, run the deep test.
+Железо тестами не проверено - запустите полную диагностику.	Hardware was not tested. Run the full diagnostics.
+Падают конкретные программы	Specific apps crash
+Программам не хватает памяти	Apps run out of memory
+Падений программ за 30 дней не найдено	No app crashes found in 30 days
+{}. Начните с их обновления или переустановки.	{}. Start by updating or reinstalling them.
+macOS закрывала программы из-за нехватки памяти.	macOS closed apps because of low memory.
+Вывод	Conclusion
+{}: подтверждения жалобы не найдено	{}: the complaint was not confirmed
+Найдено	Found
+разряд	discharge
+Постоянный отказ	Permanent failure
+нет	no
+Кто не даёт уснуть	What prevents sleep
+Износ батареи	Battery wear
+ёмкость {}% от новой{}	capacity {}% of new{}
+, циклов {}	, cycles {}
+Полная ёмкость	Full capacity
+Потребление в момент проверки	Power draw during the check
+{} Вт -> полного заряда хватит примерно на {} ч (замер во время диагностики - в простое автономность выше)	{} W -> a full charge lasts about {} h (measured during diagnostics, longer when idle)
+Расход во сне (крышка закрыта)	Drain during sleep (lid closed)
+{}% в час	{}% per hour
+Не дают системе уснуть	Preventing sleep
+Батарея неисправна (постоянный отказ контроллера)	Battery is faulty (permanent controller failure)
+Требуется замена батареи.	The battery must be replaced.
+Причина - износ батареи: {}% ёмкости	Cause: battery wear, {}% capacity
+Батарея держит заметно меньше, чем новая; замена рекомендуется ниже 80%.	The battery holds noticeably less than a new one. Replacement is recommended below 80%.
+Причина - разряд во сне: {}% в час	Cause: drain during sleep, {}% per hour
+Компьютер часто просыпается в фоне; см. раздел «Сон и пробуждения».	The computer often wakes in the background, see "Sleep and wake".
+Батарея исправна{}.	The battery is healthy{}.
+({}% ёмкости)	({}% capacity)
+Время работы определяется нагрузкой: при {} Вт - около {} ч (замер шёл во время диагностики, в простое - дольше).	Battery life depends on the load: at {} W it lasts about {} h (measured during diagnostics, longer when idle).
+Не дают уснуть: {}. Их лучше закрывать, когда не нужны.	Preventing sleep: {}. Close them when not needed.
+Батарея исправна, быстро садится под нагрузкой	Battery is healthy, drains fast under load
+Входящее питание	Power input
+Сон системы	System sleep
+Состояние	Status
+от сети	on AC power
+заряжается	charging
+Зарядка и порты: {}	Charging and ports: {}
+Проверьте разъём и кабель; см. раздел «Порты USB-C».	Check the connector and the cable, see "USB-C ports".
+Зарядка работает: питание от адаптера принимается	Charging works: power from the adapter is accepted
+Проверьте другой кабель/блок, если проблема проявляется не всегда; для точных замеров - внешний тестер.	Try another cable or adapter if the problem comes and goes. For exact measurements use an external tester.
+Во время проверки зарядка не была подключена	The charger was not connected during the check
+Подключите адаптер и повторите проверку, чтобы оценить контракт PD и просадку по питанию.	Connect the adapter and repeat the check to evaluate the PD contract and voltage drop.
+Целочисленная (АЛУ, умножитель)	Integer (ALU, multiplier)
+Плавающая точка (FMA)	Floating point (FMA)
+Векторная (SIMD)	Vector (SIMD)
+Кэш L1/L2 (чтение-запись)	L1/L2 cache (read/write)
+Кристалл SoC	SoC die
+Считаю эталонные результаты...	Computing reference results...
+Эталонные вычисления не совпали между двумя прогонами - процессор считает неверно уже без нагрузки!	Reference results differ between two runs: the CPU computes wrong even without load!
+Нагрузка на {} потоков, {} с	Load on {} threads, {} s
+Тест остановлен	Test stopped
+Ошибок вычислений нет - процессор стабилен под нагрузкой	No computation errors, the CPU is stable under load
+ОШИБКИ ВЫЧИСЛЕНИЙ: {} - процессор нестабилен	COMPUTATION ERRORS: {}, the CPU is unstable
+Температура кристалла: {} -> максимум {} °C	Die temperature: {} -> max {} °C
+Троттлинг (серьёзное тепловое давление по оценке macOS) {} с из {} - производительность ограничивалась нагревом.	Throttling (serious thermal pressure according to macOS) {} s of {}: heat limited performance.
+Итераций на поток: {}-{} - ОС равномерно перекладывала потоки между ядрами.	Iterations per thread: {}-{}. The OS moved threads between cores evenly.
+Итераций на поток: от {} до {} - часть потоков работала на медленных (энергоэффективных) ядрах или упиралась в троттлинг.	Iterations per thread: from {} to {}. Some threads ran on slow (efficiency) cores or were throttled.
+Ошибки в потоках: {}	Errors in threads: {}
+По типу нагрузки: {}	By load type: {}
+Первая ошибка на {}-й секунде.	First error at second {}.
+Ошибки при нормальной температуре чаще указывают на питание (VRM, конденсаторы) или деградацию кристалла; ошибки после нагрева - на охлаждение.	Errors at normal temperature usually point to power delivery (VRM, capacitors) or a degraded die. Errors after warm-up point to cooling.
+Это может не исправить проблему на 100%. Iris предлагает самый вероятный способ. Если не помогло, нужен осмотр мастером.	This may not fix the problem 100%. Iris suggests the most likely solution. If it does not help, a technician should take a look.
+Отключить {}	Disable {}
+Файл {} будет перенесён в папку «{}». Вернуть его можно на этой же странице.	The file {} will be moved to "{}". You can put it back on this same page.
+Открыть резервное копирование	Open backup settings
+Открыть обновления	Open updates
+Открыть диспетчер процессов	Open task manager
+Открыть настройки батареи	Open battery settings
+Открыть диспетчер устройств	Open device manager
+Программы уже удалены, а их автозапуск остался. Его можно отключить без вреда для системы.	The apps are gone but their startup items remain. They can be disabled without harm to the system.
+Обновите или переустановите программу, которой принадлежит служба.	Update or reinstall the app that owns the service.
+Если программа не нужна, удалите её полностью.	If you do not need the app, remove it completely.
+Откройте настройки и разрешите расширение или удалите программу, которой оно принадлежит.	Open settings and allow the extension, or remove the app it belongs to.
+Открыть расширения	Open extensions
+Обновите программы, которые установили эти драйверы.	Update the apps that installed these drivers.
+Неиспользуемые программы удалите их собственным деинсталлятором.	Remove unused apps with their own uninstaller.
+Переустановите драйвер устройства с сайта производителя компьютера.	Reinstall the device driver from the computer maker's website.
+Если устройство не определяется совсем, проверьте его шлейф и разъём.	If the device is not detected at all, check its cable and connector.
+Сбросьте кэш имён.	Flush the DNS cache.
+Отключите на время VPN и фильтры трафика.	Temporarily turn off VPN and traffic filters.
+Если не помогло, укажите в настройках сети DNS 1.1.1.1 или 8.8.8.8.	If it does not help, set DNS to 1.1.1.1 or 8.8.8.8 in network settings.
+Проверьте сеть рядом с роутером и на другом устройстве.	Check the network near the router and on another device.
+Если рядом с роутером сигнал тоже слабый, проверьте антенны и их кабели.	If the signal is weak near the router too, check the antennas and their cables.
+Открыть Wi-Fi	Open Wi-Fi
+Перезагрузите роутер.	Restart the router.
+Для кабеля: замените его и проверьте разъём.	For wired: replace the cable and check the connector.
+Для Wi-Fi: перейдите на 5 ГГц или смените канал.	For Wi-Fi: switch to 5 GHz or change the channel.
+Открыть настройки сети	Open network settings
+Освободите хотя бы 10% диска: большие загрузки, старые видео, ненужные программы.	Free at least 10% of the disk: large downloads, old videos, unneeded apps.
+Очистите корзину, проверив её содержимое.	Empty the trash after checking what is in it.
+Открыть хранилище	Open storage
+Выключайте через меню, не удерживая кнопку питания.	Shut down from the menu, do not hold the power button.
+Если компьютер зависает сам, сначала устраните зависания (раздел «Сбои»).	If the computer freezes by itself, fix the freezes first (see "Crashes").
+Сразу сделайте резервную копию.	Make a backup right now.
+Накопитель нужно менять, программно это не лечится.	The drive must be replaced, software cannot fix it.
+Сделайте резервную копию.	Make a backup.
+Проверьте кабель и разъём накопителя, затем повторите проверку.	Check the drive's cable and connector, then repeat the check.
+Если ошибки продолжаются, накопитель нужно менять.	If errors continue, the drive must be replaced.
+Посмотрите, какая программа много пишет на диск.	Find out which app writes a lot to the disk.
+При нехватке памяти закройте лишние программы: система пишет своп.	If memory is low, close unneeded apps: the system is writing swap.
+Закройте программы, которые занимают больше всего памяти.	Close the apps that use the most memory.
+Перезагрузите компьютер, чтобы освободить своп.	Restart the computer to free swap.
+Если повторяется постоянно, нужно больше ОЗУ (если её можно добавить).	If it keeps happening, more RAM is needed (if it can be added).
+Найдите программу с самой высокой нагрузкой и перезапустите её.	Find the app with the highest load and restart it.
+Обновите систему и драйверы.	Update the system and drivers.
+Отключите всё внешнее и проверьте, повторится ли сбой.	Disconnect everything external and see if the crash repeats.
+Прогоните тест оперативной памяти и процессора в Iris.	Run the RAM and CPU tests in Iris.
+Расшифровать:	Decode:
+Расшифровать, кто мешал	Find out what was blocking
+Перед выключением закройте VPN и тяжёлые программы.	Close VPN and heavy apps before shutting down.
+Обновите программу, которая падала перед зависанием, если она указана в отчёте.	Update the app that crashed before the stall, if the report names one.
+Обновите или переустановите названную программу.	Update or reinstall the named app.
+Если это VPN, отключайте его перед выключением.	If it is a VPN, turn it off before shutting down.
+Закройте лишние программы и вкладки браузера.	Close unneeded apps and browser tabs.
+Обновите программу до последней версии.	Update the app to the latest version.
+Не помогло: удалите и установите заново.	Still crashing: uninstall it and install again.
+Падают разные программы: проверьте оперативную память в Iris.	Different apps crash: test RAM in Iris.
+Перезапустите названные программы или обновите их.	Restart the named apps or update them.
+Переустановите драйвер видеокарты с сайта производителя.	Reinstall the graphics driver from the manufacturer's website.
+Проверьте температуру и питание, уберите разгон.	Check temperature and power, remove overclocking.
+Прогоните тесты видеопамяти и процессора в Iris.	Run the VRAM and CPU tests in Iris.
+Проверьте блок питания и батарею.	Check the power supply and the battery.
+Проверьте температуру под нагрузкой тестом процессора в Iris.	Check the temperature under load with the CPU test in Iris.
+Батарею нужно заменить.	The battery must be replaced.
+До замены включите режим экономии энергии.	Until then, turn on power saving mode.
+Закройте названные программы, когда они не нужны.	Close the named apps when you do not need them.
+Закройте тяжёлые программы и освободите вентиляцию.	Close heavy apps and clear the vents.
+Почистите систему охлаждения и замените термопасту, если перегрев постоянный.	Clean the cooling system and replace thermal paste if it always overheats.
+Отключите пробуждение для доступа к сети.	Turn off wake for network access.
+Отключите лишние Bluetooth-устройства.	Disconnect unneeded Bluetooth devices.
+Обновите систему: часть таких задержек исправляют обновления.	Update the system: updates fix some of these delays.
+Отключите зарядку и всё из разъёма.	Disconnect the charger and everything from the port.
+Просушите не меньше суток, без фена.	Let it dry for at least a day, without a hair dryer.
+После просушки проверьте контакты на коррозию.	After drying, check the contacts for corrosion.
+Почистите разъём и попробуйте другой кабель и блок питания.	Clean the port and try another cable and power adapter.
+Если не помогло, разъём нужно проверить тестером.	If it does not help, the port must be checked with a tester.
+Переставьте модули памяти и протестируйте каждый отдельно.	Reseat the memory modules and test each one separately.
+Уберите разгон памяти (XMP/EXPO).	Remove memory overclocking (XMP/EXPO).
+Распаянную память можно заменить только пайкой.	Soldered memory can only be replaced by resoldering.
+Уберите разгон видеокарты и проверьте температуру памяти.	Remove GPU overclocking and check memory temperature.
+Если ошибки остались, неисправна микросхема видеопамяти.	If errors remain, a VRAM chip is faulty.
+Уберите разгон и андервольт.	Remove overclocking and undervolting.
+Проверьте охлаждение и питание процессора.	Check CPU cooling and power.
+Сбросить кэш DNS	Flush DNS cache
+Система забудет сохранённые адреса сайтов и запросит их заново. Данные не пострадают.	The system will forget saved site addresses and request them again. Your data is safe.
+Проверить системные файлы	Check system files
+Восстановить образ системы	Repair the system image
+Открыть автозагрузку	Open startup apps
+Открыть службы	Open services
+(код	(code
+Перезапустить {}	Restart {}
+Служба {} будет остановлена и запущена заново.	The service {} will be stopped and started again.
+Отключено	Disabled
+у пути нет имени файла	the path has no file name
+{} уже существует	{} already exists
+Возвращён {}. Заработает после следующего входа в систему.	Restored {}. Takes effect after the next login.
+пустая команда	empty command
+Выполнено: {}	Done: {}
+Файл вне личной папки автозапуска, Iris его не трогает	The file is outside your personal startup folder, Iris does not touch it
+Отключён {}, файл лежит в {}	Disabled {}, the file is in {}
+ОШИБКА {}	ERROR {}
+ВНИМАНИЕ. {}	ATTENTION. {}
+Исправлять нечего: проблем с готовым решением не найдено.	Nothing to fix: no problems with a known solution.
+[{}] доступно в окне Iris	[{}] available in the Iris window
+Готового решения нет: {}	No known solution: {}
+Диагностика всех узлов...	Checking all components...
+Тест оперативной памяти...	RAM test...
+Тест оперативной памяти: {} ({}%)	RAM test: {} ({}%)
+Тест видеопамяти...	VRAM test...
+программная (CPU)	software (CPU)
+Тест видеопамяти: {} ({}%)	VRAM test: {} ({}%)
+Стабильность процессора ({} с)...	CPU stability ({} s)...
+Стабильность процессора: {} из {} с, ошибок {}	CPU stability: {} of {} s, errors {}
+Вердикт и акт...	Verdict and report...
+дискретная	discrete
+встроенная	integrated
+виртуальная	virtual
+другая	other
+не удалось открыть GPU: {}	could not open GPU: {}
+не удалось прочитать результат с GPU: {}	could not read the result from GPU: {}
+Адрес в адресе	Address in address
+Инверсный адрес	Inverse address
+Шахматка	Checkerboard
+Инверсная шахматка	Inverse checkerboard
+Бегущая единица	Walking one
+Бегущий ноль	Walking zero
+Случайные данные	Random data
+Инверсные случайные	Inverse random
+Открываю GPU...	Opening GPU...
+GPU не найден	GPU not found
+Выделяю видеопамять...	Allocating VRAM...
+Драйвер не выделил ни одного блока видеопамяти	The driver did not allocate any VRAM
+Выделено {} МБ в {} блоках	Allocated {} MB in {} blocks
+Самопроверка не пройдена (найдено {} ошибок вместо 1) - результатам на этом GPU доверять нельзя	Self-test failed (found {} errors instead of 1), results on this GPU cannot be trusted
+{} (сдвиг {})	{} (shift {})
+Удержание: нули	Retention: zeros
+Удержание: единицы	Retention: ones
+(сдвиг	(shift
+Удержание	Retention
+Ошибок не найдено, проверено {} МБ видеопамяти	No errors found, {} MB of VRAM tested
+НАЙДЕНО ОШИБОК ВИДЕОПАМЯТИ: {}	VRAM ERRORS FOUND: {}
+Бегущ	Walking
+Сбойные биты слова: {}	Failing bits: {}
+По байтовым линиям: {}	By byte lanes: {}
+байт {}: {}	byte {}: {}
+Ошибки в блоках памяти: {}	Errors in memory blocks: {}
+Ошибки в 1-2 битах - похоже на дефект конкретной микросхемы/линии данных (на дискретной карте - один чип GDDR).	Errors in 1-2 bits look like a defect of one chip or data line (on a discrete card, one GDDR chip).
+Ошибки во многих битах - вероятны перегрев, нестабильное питание памяти, разгон или проблема контроллера памяти GPU.	Errors in many bits suggest overheating, unstable memory power, overclocking or a GPU memory controller problem.
+Все ошибки попадают в одну 256-байтовую полосу из 8 (№{}) - вероятен один канал памяти.	All errors fall into one 256-byte lane of 8 (#{}), probably one memory channel.
+Собираю данные...	Collecting data...
+HTML-отчёт сохранён и открыт: {}	HTML report saved and opened: {}
+Не удалось сохранить: {}	Could not save: {}
+Отчёт сохранён: {}	Report saved: {}
+друг	friend
+Здравствуй, {}, чего желаешь?	Hello, {}, what would you like?
+Приветик, {}	Hi there, {}
+Надеюсь, ты хорошо проводишь время, {}	Hope you are having a good time, {}
+У тебя что-то случилось? Давай посмотрим.	Did something happen? Let's take a look.
+Данные обновлены	Data updated
+сейчас	now
+{} мин	{} min
+{} с	{} s
+{} МБ/с	{} MB/s
+троттлинг	throttling
+перегрев	overheating
+давление повышено	pressure is high
+давление критическое	pressure is critical
+Процессор и графика	CPU and graphics
+Память	Memory
+Занято	Used
+Температура, °C	Temperature, °C
+Батарея	Battery
+Батарея: заряд + / разряд -	Battery: charge + / discharge -
+{} Вт	{} W
+Чтение	Read
+Запись	Write
+Сеть	Network
+Приём	Received
+Передача	Sent
+Обновить	Refresh
+Ещё	More
+Отчёт HTML	HTML report
+Снимок JSON	JSON snapshot
+Отчёт для разработчика	Report for the developer
+Файл на рабочий стол, без серийных номеров и имён	A file on the desktop, without serial numbers and names
+На рабочем столе: {}	On the desktop: {}
+Дождитесь конца проверки	Wait until the check is finished
+Тема: ночь	Theme: night
+Тема: мастерская	Theme: workshop
+Приёмка и акт	Intake and report
+Сводка	Summary
+Исправления	Fixes
+Мониторинг	Monitoring
+Устройство	Device
+Тесты	Tests
+Порты USB-C	USB-C ports
+Оперативная память	RAM
+Видеопамять	VRAM
+Процессор	CPU
+Все инструменты	All tools
+Собираю данные об устройстве...	Collecting device data...
+{}, данные от {}	{}, data from {}
+Вердикт по узлам	Verdict by component
+Что требует внимания	Needs attention
+Как исправить	How to fix
+Заметки: {}	Notes: {}
+Обновляется само, пока раздел открыт	Updates by itself while this page is open
+Не удалось собрать: {}	Could not collect: {}
+Что можно сделать с найденными проблемами. Без подтверждения Iris ничего не меняет.	What can be done about the problems found. Iris changes nothing without your confirmation.
+Не получилось. {}	Did not work. {}
+{}. Проверяю, помогло ли...	{}. Checking if it helped...
+{}. Проблема пока осталась: попробуйте следующий шаг или покажите мастеру.	{}. The problem is still there: try the next step or show it to a technician.
+{}. При повторной проверке проблема не найдена. Понаблюдайте: она может вернуться.	{}. The problem was not found on recheck. Keep an eye on it, it may come back.
+{}. Нужны права администратора, запустите команду сами:	{}. Administrator rights required, run the command yourself:
+Скопировано	Copied
+Скопировать	Copy
+Выполнить	Run
+Отмена	Cancel
+Исправлять нечего: проблем с готовым решением нет.	Nothing to fix: no problems with a known solution.
+Готового решения нет	No known solution
+Отключено раньше	Disabled earlier
+Вернуть	Restore
+Не удалось вернуть: {}	Could not restore: {}
+30 с	30 s
+1 мин	1 min
+2 мин	2 min
+5 мин	5 min
+15 мин	15 min
+Остановить запись	Stop recording
+Запись сохранена: {}	Recording saved: {}
+идёт запись	recording
+Записать в CSV	Record to CSV
+Пишу в {}	Writing to {}
+Не удалось начать запись: {}	Could not start recording: {}
+Ядра	Cores
+Паттерны уровня memtest: ищет залипшие биты, ошибки адресации и ячейки, теряющие заряд.	memtest-grade patterns: finds stuck bits, addressing errors and cells that lose charge.
+Объём:	Size:
+МБ	MB
+(доступно для теста ~{} МБ)	(available for the test ~{} MB)
+Проходов:	Passes:
+Потоков:	Threads:
+Что проверять	What to test
+пауза	pause
+с	s
+Остановить	Stop
+Запустить тест	Start test
+Ошибок: {}	Errors: {}
+Ошибок не найдено	No errors found
+Тест не запустился	The test did not start
+Остановлен	Stopped
+Идёт тест...	Testing...
+Проход {}/{}, паттерн {}/{}: {}, прошло {}	Pass {}/{}, pattern {}/{}: {}, elapsed {}
+Проход	Pass
+Паттерн	Pattern
+Ошибок	Errors
+Время	Time
+Скорость	Speed
+{} ГБ/с	{} GB/s
+Карта сбойных битов (линии данных 0-63)	Failing bit map (data lines 0-63)
+ошибок на бит	errors per bit
+Первые ошибки (сохранено {} из {})	First errors (saved {} of {})
+Смещение	Offset
+Ожидалось	Expected
+Тестер портов USB-C	USB-C port tester
+Ищет обрывы и КЗ через контроллер порта. Это функциональная проверка, не измерение.	Finds opens and shorts through the port controller. This is a functional check, not a measurement.
+Извините, на этом устройстве проверка портов недоступна. {}	Sorry, the port check is not available on this device. {}
+Используйте внешний тестер порта.	Use an external port tester.
+Порт Mac:	Mac port:
+- подключено	- connected
+Разъём устройства, Type-C 24 pin	Device connector, Type-C 24 pin
+Порт {} Mac, Type-C 24 pin	Mac port {}, Type-C 24 pin
+Сторона A - ряд шага 1, сторона B - ряд шага 2 (условно)	Side A is the row of step 1, side B is the row of step 2 (by convention)
+работает	works
+не работает	does not work
+возможно КЗ	possible short
+не проверить	cannot be tested
+ждёт шага	waiting for step
+Почему «?»:	Why "?":
+Быстрый тест разъёма устройства	Quick test of the device connector
+Подключите устройство к выбранному порту исправным кабелем и нажмите «Начать». Дальше Iris сама дождётся стабильного подключения и переворота штекера.	Connect the device to the selected port with a good cable and press "Start". Iris will then wait for a stable connection and for you to flip the plug.
+Начать быстрый тест	Start quick test
+Шаг 1: жду стабильного подключения...	Step 1: waiting for a stable connection...
+Шаг 1: подключите устройство к порту	Step 1: connect the device to the port
+Шаг 1 записан	Step 1 recorded
+Шаг 2: переверните штекер В УСТРОЙСТВЕ	Step 2: flip the plug IN THE DEVICE
+Шаг 2: жду, пока устройство переподключится...	Step 2: waiting for the device to reconnect...
+Mac этот переворот не видит напрямую - Iris ловит отключение и повторное подключение. Если устройство так и не определится, это тоже результат: шаг запишется как «не определилось».	The Mac cannot see this flip directly, Iris detects the disconnect and reconnect. If the device is never detected, that is a result too: the step is recorded as "not detected".
+Записать шаг 2 вручную	Record step 2 manually
+Итог	Result
+Не измерение: Iris видит, работают ли линии, но не их сопротивление. Для замеров - внешний тестер.	Not a measurement: Iris sees whether lines work, not their resistance. For measurements use an external tester.
+Проверить ещё раз	Check again
+Отменить	Cancel
+Сейчас на порту {}: {}	Now on port {}: {}
+подключено, {}	connected, {}
+пусто	empty
+Подробности: порты, питание, журнал	Details: ports, power, log
+Живая схема порта {} Mac:	Live diagram of Mac port {}:
+подключено	connected
+свободен	free
+Пара: {}	Pair: {}
+Линии: {}	Lines: {}
+есть, {}.0	yes, {}.0
+E-marker кабеля: {}	Cable E-marker: {}
+есть	yes
+Умеет: {}	Supports: {}
+Перегрузок по току: {}	Overcurrent events: {}
+ЖИДКОСТЬ В РАЗЪЁМЕ	LIQUID IN THE PORT
+Жидкости нет	No liquid
+Подключений за всё время: {}	Connections in total: {}
+Контракт PD: {} В × {} А (блок {} Вт)	PD contract: {} V × {} A (adapter {} W)
+Профили источника: {}	Source profiles: {}
+{}В×{}А	{}V×{}A
+Фактически: {} В × {} А = {} Вт	Actual: {} V × {} A = {} W
+Сопротивление силовой цепи ~{} мОм (оценка)	Power path resistance ~{} mOhm (estimate)
+Журнал событий (опрос каждые 0.25 с, в фоне)	Event log (polled every 0.25 s in background)
+Пока тихо.	Quiet so far.
+НЕТ	NO
+КЗ?	SHORT?
+Тест видеопамяти	VRAM test
+Заполняет память графики паттернами и проверяет каждое слово на самом GPU. Перед тестом детектор проверяет сам себя.	Fills graphics memory with patterns and checks every word on the GPU itself. The detector tests itself first.
+GPU не найден: нет драйвера Metal/Vulkan/DX12.	GPU not found: no Metal/Vulkan/DX12 driver.
+Видеокарта	Graphics card
+Если драйвер не даст столько памяти, Iris протестирует всё, что удалось выделить, и покажет фактический объём.	If the driver does not give that much memory, Iris tests everything it could allocate and shows the actual size.
+Удержание заряда, пауза с:	Charge retention, pause s:
+Запустить тест видеопамяти	Start VRAM test
+Ошибок видеопамяти: {}	VRAM errors: {}
+Тест не выполнен	Test not completed
+Самопроверка детектора пройдена: подложенная ошибка найдена	Detector self-test passed: the planted error was found
+Самопроверка не пройдена - результатам на этом GPU доверять нельзя	Self-test failed, results on this GPU cannot be trusted
+Шаг: {}, прошло {}	Step: {}, elapsed {}
+Карта сбойных битов (32-битное слово GPU)	Failing bit map (32-bit GPU word)
+Шаг	Step
+Блок	Block
+Стабильность процессора	CPU stability
+Все ядра считают задачи с известным ответом. Ошибка означает, что процессор считает неверно под нагрузкой.	All cores solve problems with known answers. An error means the CPU computes wrong under load.
+Длительность:	Duration:
+Запустить тест процессора	Start CPU test
+Ошибок вычислений: {}	Computation errors: {}
+Эталоны не совпали	References do not match
+Процессор стабилен	CPU is stable
+Идёт нагрузка...	Load is running...
+Итераций всего: {}, прошло {}	Total iterations: {}, elapsed {}
+Температура кристалла под нагрузкой, °C	Die temperature under load, °C
+поток {}, {} ит., {} ош.	thread {}, {} it., {} err.
+быстро разряжается	drains fast
+не заряжается	does not charge
+зависает	freezes
+вылетают программы	apps crash
+греется	gets hot
+тормозит	slow
+плохой Wi-Fi	bad Wi-Fi
+Запуск...	Starting...
+Приёмка	Intake
+Заказ №	Order No.
+Клиент	Customer
+На что жалуется	Complaint
+Мастер	Technician
+Быстро, 1 мин	Quick, 1 min
+Глубоко, 5 мин	Deep, 5 min
+Остановить тесты	Stop tests
+Начать диагностику	Start diagnostics
+{} из {}	{} of {}
+проверяю	checking
+готова	ready
+Диагностика узлов	Component diagnostics
+Процессор под нагрузкой	CPU under load
+Вердикт и акт	Verdict and report
+Модель	Model
+Процессор (SoC)	Processor (SoC)
+Чип	Chip
+Объём	Size
+Серийный номер	Serial number
+Диагностика завершена	Diagnostics finished
+Заказ № {}	Order No. {}
+Открыть акт	Open report
+Акт не сохранён: {}	Report not saved: {}
+Новый заказ	New order
+Ответ клиенту	Answer to the customer
+Набор одинаков на любой системе. Если здесь что-то недоступно, рядом написано почему.	The toolset is the same on every system. If something is unavailable here, the reason is shown next to it.
+Открыть	Open
+Компьютер	Computer
+сравнение до/после	before/after comparison
+акт диагностики	diagnostic report
+отчёт диагностики	diagnostic report
+Заявленная неисправность	Reported fault
+критичных	critical
+предупреждений	warnings
+заметок	notes
+разделов проверено	sections checked
+Проблем не найдено.	No problems found.
+Ошибка сбора:	Collection error:
+Мастер: ____________________ / подпись	Technician: ____________________ / signature
+Клиент ознакомлен: ____________________ / подпись	Customer acknowledged: ____________________ / signature
+Контроллер зарядки	Charging controller
+Калибровочные	Calibration
+Плата / PMU	Board / PMU
+резерв ниже порога	spare below threshold
+температура вне допустимого диапазона	temperature out of range
+надёжность снижена из-за ошибок носителя	reliability reduced by media errors
+носитель переведён в режим только чтения	media switched to read-only
+отказ резервной памяти (volatile backup)	volatile memory backup failed
+ошибка Persistent Memory Region	Persistent Memory Region error
+не удалось открыть NVMeSMARTLib (kr=0x{})	could not open NVMeSMARTLib (kr=0x{})
+интерфейс SMART недоступен (hr=0x{})	SMART interface unavailable (hr=0x{})
+чтение SMART не удалось (0x{})	could not read SMART (0x{})
+Iris - глубокая диагностика системы	Iris, deep system diagnostics
+Графический интерфейс недоступен ({}), запускаю терминальный.	The window is unavailable ({}), starting the terminal interface.
+Сохранён {}	Saved {}
+Ошибка интерфейса: {}	Interface error: {}
+Неизвестные модули: {}. Доступны: {}	Unknown modules: {}. Available: {}
+Не удалось записать {}: {}	Could not write {}: {}
+Тест памяти: {} МБ, проходов {}, потоков {}	Memory test: {} MB, passes {}, threads {}
+проход {}, {} ошибок: {} {} с  {}	pass {}, {} errors: {} {} s  {}
+Слежу за портами (Ctrl+C - выход). Подключайте, отключайте, переворачивайте штекер...	Watching ports (Ctrl+C to exit). Connect, disconnect, flip the plug...
+[{}] {}, {}, {}, {}, драйвер: {}	[{}] {}, {}, {}, {}, driver: {}
+Тест видеопамяти: {}, {} МБ, проходов {}	VRAM test: {}, {} MB, passes {}
+{} (выделено {} МБ в {} блоках)	{} (allocated {} MB in {} blocks)
+Самопроверка детектора: OK	Detector self-test: OK
+Самопроверка детектора: НЕ ПРОЙДЕНА	Detector self-test: FAILED
+Тест стабильности CPU: {} потоков, {} с	CPU stability test: {} threads, {} s
+{} с, итераций {}, ошибок {}{}	{} s, iterations {}, errors {}{}
+ВНИМАНИЕ: эталонные вычисления не совпали ещё до нагрузки	ATTENTION: reference results differ even before the load
+Не удалось прочитать {}: {}	Could not read {}: {}
+{} - не JSON-отчёт Iris: {}	{} is not an Iris JSON report: {}
+Сравнение сохранено: {}	Comparison saved: {}
+Iris, полная диагностика{}	Iris, full diagnostics{}
+(быстрый режим)	(quick mode)
+Не удалось сохранить акт: {}	Could not save the report: {}
+Ответ на жалобу:	Answer to the complaint:
+Акт: {}	Report: {}
+Снимок для сравнения: {}	Snapshot for comparison: {}
+Время: {}	Time: {}
+Удержание заряда (bit fade)	Charge retention (bit fade)
+Каждое слово хранит свой адрес. Ловит ошибки адресных линий и декодера: запись «уходит» не туда.	Every word stores its own address. Catches address line and decoder errors, when a write lands in the wrong place.
+0101.../1010... через слово. Ловит замыкания и связанность соседних ячеек.	0101.../1010... in alternating words. Catches shorts and coupling between neighbor cells.
+Одна единица бежит по 64 битам со сдвигом от слова к слову. Ловит залипшие в 0 биты и перекрёстные помехи линий данных.	A single one walks across 64 bits, shifting from word to word. Catches bits stuck at 0 and crosstalk between data lines.
+Один ноль бежит по 64 битам. Ловит залипшие в 1 биты.	A single zero walks across 64 bits. Catches bits stuck at 1.
+Заполнение, затем проход вверх с проверкой и инверсией и проход вниз. Ловит ошибки, зависящие от порядка и соседей (coupling faults).	Fill, then an upward pass with check and inversion, then a downward pass. Catches order and neighbor dependent errors (coupling faults).
+Псевдослучайный поток и его инверсия. Ловит ошибки, зависящие от данных, которые не видят простые паттерны.	A pseudo-random stream and its inverse. Catches data dependent errors that simple patterns miss.
+Паттерн в каждом 20-м слове, инверсия в остальных. Обходит кэш и ловит помехи от соседних записей.	A pattern in every 20th word, its inverse in the rest. Bypasses the cache and catches interference from neighbor writes.
+Запись, пауза без обращений, проверка. Ловит ячейки, теряющие заряд (слабая регенерация). Долгий.	Write, pause without access, check. Catches cells that lose charge (weak refresh). Slow.
+Выделяю память...	Allocating memory...
+Не удалось выделить память такого объёма. Уменьшите размер теста.	Could not allocate that much memory. Reduce the test size.
+Память закреплена в ОЗУ (mlock)	Memory is locked in RAM (mlock)
+Не удалось закрепить память (mlock) - ОС может выгрузить её в своп; уменьшите объём	Could not lock memory (mlock), the OS may swap it out. Reduce the size
+НАЙДЕНО ОШИБОК: {}	ERRORS FOUND: {}
+Сбойные биты (линии данных): {}	Failing bits (data lines): {}
+байт {} (биты {}-{}): {}	byte {} (bits {}-{}): {}
+Все ошибки в одном бите - похоже на дефект одной линии данных или одной микросхемы.	All errors are in one bit: looks like a defect of one data line or one chip.
+Ошибки сосредоточены в одной байтовой линии - вероятна неисправность одной микросхемы (или канала) памяти.	Errors are concentrated in one byte lane: probably one faulty chip (or memory channel).
+Ошибки разбросаны по многим битам - вероятны проблемы питания, разгона, перегрева или контроллера памяти.	Errors are spread over many bits: probably power, overclocking, overheating or the memory controller.
+норма	ok
+инфо	info
+внимание	warning
+критично	critical
+Модуль пока не реализован для этой ОС	Module is not available for this OS yet
+Глубокая диагностика есть для macOS и Windows. Текущая ОС: {}.	Deep diagnostics is available for macOS and Windows. Current OS: {}.
+Данные не получены	No data received
+{}. Раздел не проверен.	{}. Section not checked.
+sysinfo недоступен	sysinfo unavailable
+Iris читает состояние контроллера порта, а не меряет пины напрямую. Цель - выявить КЗ, обрывы и нерабочие линии. Числовые оценки (сопротивление силовой цепи и т.п.) косвенные и неточные: в них входят допуск блока питания, кабель и разъём. Для точных замеров используйте внешний тестер порта.	Iris reads the state of the port controller, it does not measure pins directly. The goal is to find shorts, opens and dead lines. Numeric estimates (power path resistance etc.) are indirect and imprecise: they include the adapter's tolerance, the cable and the connector. For exact measurements use an external port tester.
+Эта ОС пока не поддерживается. Используйте внешний тестер порта.	This OS is not supported yet. Use an external port tester.
+ПОДКЛЮЧЕНО	CONNECTED
+отключено	disconnected
+{}: ориентация {}	{}: orientation {}
+{}: активные линии {} -> {}	{}: active lines {} -> {}
+{}: PD-партнёр {}	{}: PD partner {}
+есть (PD {})	yes (PD {})
+{}: e-marker кабеля {}	{}: cable e-marker {}
+обнаружен	detected
+пропал	gone
+{}: ПЕРЕГРУЗКА ПО ТОКУ (счётчик {} -> {})	{}: OVERCURRENT (counter {} -> {})
+{}: жидкость {}	{}: liquid {}
+ОБНАРУЖЕНА	DETECTED
+не обнаружена	not detected
+{}: разводка линий {}	{}: line mapping {}
+Питание: {}	Power: {}
+внешний источник подключён	external source connected
+внешний источник отключён	external source disconnected
+Питание: контракт {} В, {} Вт	Power: contract {} V, {} W
+TX1/RX1 (сторона A разъёма)	TX1/RX1 (connector side A)
+TX2/RX2 (сторона B разъёма)	TX2/RX2 (connector side B)
+обе пары (4 линии, DisplayPort/USB4)	both pairs (4 lanes, DisplayPort/USB4)
+ориентация 1	orientation 1
+ориентация 2 (штекер перевёрнут)	orientation 2 (plug flipped)
+не определена	unknown
+Функциональный тест портов недоступен	Functional port test is unavailable
+{} Используйте внешний тестер порта.	{} Use an external port tester.
+Данные о портах ограничены	Port data is limited
+Ориентация штекера	Plug orientation
+Задействованная пара (по мультиплексору)	Pair in use (by multiplexer)
+Активные линии	Active lines
+PD-партнёр	PD partner
+есть, PD {}.0	yes, PD {}.0
+E-marker кабеля	Cable E-marker
+нет (пассивный кабель или не прочитан)	no (passive cable or not read)
+Активный кабель	Active cable
+да	yes
+Поддерживаемые линии	Supported lines
+Подключений за всё время	Connections in total
+Разводка SS-линий (мультиплексор)	SS line mapping (multiplexer)
+Прошивка контроллера порта	Port controller firmware
+{}: схема пинов (B слева, A справа)	{}: pin diagram (B left, A right)
+{}: {} перегрузок по току	{}: {} overcurrent events
+Контроллер порта отключал питание из-за превышения тока. Признак КЗ в подключаемом устройстве, кабеле или в самом разъёме (VBUS↔GND, VBUS↔CC/SBU).	The port controller cut power because of excess current. A sign of a short in the connected device, the cable or the port itself (VBUS↔GND, VBUS↔CC/SBU).
+{}: жидкость в разъёме	{}: liquid in the port
+Не подключайте зарядку до просушки: риск электрохимической коррозии и КЗ.	Do not connect the charger until dry: risk of corrosion and shorts.
+Контракт PD	PD contract
+{} В × {} А (блок {} Вт)	{} V × {} A (adapter {} W)
+Профили источника	Source profiles
+Фактически на входе	Actual input
+{} В × {} А = {} Вт	{} V × {} A = {} W
+Сопротивление силовой цепи (оценка)	Power path resistance (estimate)
+~{} мОм	~{} mOhm
+Причина отсутствия зарядки (код)	Reason for not charging (code)
+Большая просадка по питанию: ~{} мОм	Large voltage drop: ~{} mOhm
+Напряжение на входе заметно ниже договорённого. Возможны окисленные или изношенные контакты VBUS/GND, плохой кабель или слабый блок. Сравните с другим кабелем и блоком.	Input voltage is noticeably below the contract. Possible oxidized or worn VBUS/GND contacts, a bad cable or a weak adapter. Compare with another cable and adapter.
+USB-устройства	USB devices
+Это функциональная проверка, не измерение	This is a functional check, not a measurement
+Low Speed 1.5 Мбит/с	Low Speed 1.5 Mbit/s
+Full Speed 12 Мбит/с	Full Speed 12 Mbit/s
+High Speed 480 Мбит/с (USB 2)	High Speed 480 Mbit/s (USB 2)
+SuperSpeed 5 Гбит/с (USB 3)	SuperSpeed 5 Gbit/s (USB 3)
+SuperSpeed+ 10 Гбит/с	SuperSpeed+ 10 Gbit/s
+SuperSpeed {} Гбит/с (USB 3)	SuperSpeed {} Gbit/s (USB 3)
+USB-устройство	USB device
+Apple HPM: состояние CC, линий, PD, перегрузок и датчика жидкости	Apple HPM: state of CC, lines, PD, overcurrent and liquid sensor
+Не найден контроллер портов USB-C (старый Mac или порты без HPM).	USB-C port controller not found (old Mac or ports without HPM).
+Ядро не видит контроллеров Type-C (/sys/class/typec пуст): порт «глупый» или нет драйвера UCSI/TCPM.	The kernel sees no Type-C controllers (/sys/class/typec is empty): a basic port or no UCSI/TCPM driver.
+Linux typec: подключение, ориентация, роли, PD-партнёр и e-marker. Счётчиков перегрузок и датчика жидкости ядро не отдаёт.	Linux typec: connection, orientation, roles, PD partner and e-marker. The kernel does not expose overcurrent counters or the liquid sensor.
+Умный контроллер USB-C (UCSI) не найден: у этого компьютера порты без доступной диагностики.	No smart USB-C controller (UCSI) found: ports on this computer have no diagnostics.
+Найден контроллер Type-C ({}). Windows отдаёт его данные только драйверам ядра - детальная проверка линий будет доступна в IrisOS / Linux live.	Type-C controller found ({}). Windows gives its data only to kernel drivers, detailed line checks will be available in IrisOS / Linux live.
+не подключено	not connected
+есть контакт	contact present
+срабатывала защита по току	overcurrent protection tripped
+питание без перегрузок	power without overcurrent
+CC + обмен PD	CC + PD exchange
+CC: устройство определено	CC: device detected
+в этой ориентации не используется	not used in this orientation
+USB 2 работает	USB 2 works
+данных нет (зарядка или устройство без USB-данных)	no data (charging only or a device without USB data)
+порт без USB 2	port without USB 2
+SBU используется только для DisplayPort и аксессуаров	SBU is used only for DisplayPort and accessories
+этот порт Mac без USB 3 - SS-пары проверить нельзя	this Mac port has no USB 3, SS pairs cannot be tested
+USB 3 работает	USB 3 works
+пара другой ориентации	pair of the other orientation
+USB 3 не задействован (устройство USB 2?)	USB 3 not in use (USB 2 device?)
+Устройство не определилось ни в одной ориентации: проверьте кабель; если кабель исправен - обрыв GND/VBUS/CC в разъёме устройства или неисправен его контроллер питания.	The device was not detected in either orientation: check the cable. If the cable is good, there is an open on GND/VBUS/CC in the device port or its power controller is faulty.
+В шаге {} устройство не определилось вовсе - вероятен обрыв CC (или GND/VBUS) на одной стороне разъёма устройства.	In step {} the device was not detected at all: probably an open on CC (or GND/VBUS) on one side of the device port.
+SS-пары (USB 3)	SS pairs (USB 3)
+{}: работают в обеих ориентациях.	{}: work in both orientations.
+{}: работают только в шаге 1 - в перевёрнутом положении линия не работает. Подозрение на контакты этой линии с одной стороны разъёма устройства.	{}: work only in step 1, the line is dead when flipped. Suspect the contacts of this line on one side of the device port.
+{}: работают только в шаге 2. Подозрение на контакты этой линии с одной стороны разъёма устройства.	{}: work only in step 2. Suspect the contacts of this line on one side of the device port.
+D+/D- не работают ни в одной ориентации: устройство заряжается, но данных нет. Проверьте кабель, затем линии D+/D- устройства.	D+/D- do not work in either orientation: the device charges but there is no data. Check the cable, then the device's D+/D- lines.
+Обмен PD по CC проходит в обеих ориентациях.	PD exchange over CC works in both orientations.
+PD договаривается только в одной ориентации - подозрение на одну из линий CC устройства.	PD works only in one orientation: suspect one of the device's CC lines.
+PD с этим портом не используется - CC проверена только на определение подключения.	PD is not used with this port, CC was checked only for detection.
+Срабатывала защита по току - вероятно КЗ по питанию в устройстве или кабеле.	Overcurrent protection tripped: probably a power short in the device or cable.
+срабатывала защита по току - вероятно КЗ по питанию	overcurrent protection tripped, probably a power short
+питание и земля есть: устройство определилось	power and ground present: the device was detected
+устройство не определилось ни в одном шаге	the device was not detected in any step
+выполните шаг 1	do step 1
+DisplayPort работает	DisplayPort works
+SBU нужен только для DisplayPort и аксессуаров - телефоном не проверяется	SBU is needed only for DisplayPort and accessories, a phone cannot test it
+выполните шаг {}	do step {}
+в шаге {} устройство не определилось - подозрение на этот ряд контактов	in step {} the device was not detected, suspect this row of contacts
+CC: устройство определилось	CC: device detected
+USB 2 работает в шаге {}	USB 2 works in step {}
+(а в другом шаге работал - дефект этого ряда)	(but worked in the other step: a defect of this row)
+ни в одном шаге - проверьте кабель	in neither step, check the cable
+USB 2 не поднялся{}	USB 2 did not come up{}
+порт Mac без USB 2	Mac port without USB 2
+порт {} Mac без USB 3 - для проверки SS-пар подключите к порту с USB 3	Mac port {} has no USB 3, connect to a USB 3 port to test SS pairs
+USB 3 работает в шаге {}	USB 3 works in step {}
+USB 3 работал в другом шаге, а здесь нет - дефект этой пары	USB 3 worked in the other step but not here: a defect of this pair
+устройство или кабель работают только по USB 2 - SS-пары не используются	the device or cable works only over USB 2, SS pairs are not used
+Сбои и паники	Crashes and panics
+Паники ядра	Kernel panics
+Зависания при выключении	Shutdown stalls
+Нехватка памяти (jetsam)	Low memory (jetsam)
+Падения приложений	App crashes
+Зависания приложений	App hangs
+Превышение лимитов ресурсов	Resource limit violations
+Прочие отчёты	Other reports
+выключение системы	system shutdown
+Процессы не завершились вовремя при выключении/перезагрузке (бинарный spindump).	Processes did not finish in time during shutdown/restart (binary spindump).
+ядро	kernel
+(версия {})	(version {})
+система	system
+Самый крупный процесс в момент нехватки памяти: {}	Largest process at the time of low memory: {}
+, меры: {}	, action: {}
+Отчёты за {} дней	Reports for {} days
+Отчётов нет	No reports
+Последнее выключение перед загрузкой зависло	The last shutdown before boot stalled
+Отчёт о зависании выключения создан {} - за {} до текущей загрузки. Какой-то процесс не завершался, и система выключилась принудительно. Расшифровать: sudo spindump -i "{}"	The shutdown stall report was created {}, {} before the current boot. Some process did not exit and the system was powered off by force. Decode: sudo spindump -i "{}"
+Перед зависанием выключения {} падало: {}	Before the shutdown stall {} crashed: {}
+Процесс упал или завис за несколько минут до выключения - вероятный виновник того, что система не смогла выключиться штатно.	The process crashed or hung a few minutes before shutdown. It is the likely reason the system could not shut down normally.
+{} ядра за {} дней	{} in {} days
+паника	kernel panic
+паники	kernel panics
+Последняя: {}. {}	Last: {}. {}
+Текст паники недоступен.	Panic text is unavailable.
+Выключение зависало {}	Shutdown stalled {}
+раз	times
+раза	times
+Часто виноваты VPN-клиенты, сетевые расширения и фоновые службы сторонних программ (см. «Драйверы и автозапуск»).	VPN clients, network extensions and third-party background services are often to blame (see "Drivers and startup").
+{} нехватки памяти	{} of low memory
+событие	event
+события	events
+событий	events
+macOS принудительно завершала процессы, чтобы освободить ОЗУ.	macOS force-quit processes to free RAM.
+{} падал {}	{} crashed {}
+Последний раз {}: {}	Last time {}: {}
+Процессы превышали лимиты CPU / записи на диск	Processes exceeded CPU / disk write limits
+{}. Система отметила их как аномально прожорливые - частая причина нагрева и износа SSD.	{}. The system marked them as abnormally hungry, a common cause of heat and SSD wear.
+Паспорт железа	Hardware passport
+Общее	General
+ОС	OS
+Архитектура	Architecture
+Производитель CPU	CPU vendor
+Логических ядер	Logical cores
+ОЗУ	RAM
+Детальный паспорт для этой ОС в разработке	Detailed passport for this OS is in development
+Будут: SMBIOS/DMI, SPD модулей памяти, PCI-устройства, VBIOS, контроллеры и NAND накопителей.	Coming: SMBIOS/DMI, memory SPD, PCI devices, VBIOS, drive controllers and NAND.
+неизвестен	unknown
+Идентификатор	Identifier
+Номер модели (партномер)	Model number (part number)
+Плата (target)	Board (target)
+Совместимость	Compatible
+Регион	Region
+Серийный номер платы (MLB)	Board serial number (MLB)
+Блокировка активации	Activation Lock
+включена	on
+выключена	off
+Платформа	Platform
+Ядра (всего / P / E)	Cores (total / P / E)
+Тип	Type
+Производитель чипов	Chip maker
+Беспроводные модули	Wireless modules
+Wi-Fi: модуль	Wi-Fi: module
+Wi-Fi: прошивка	Wi-Fi: firmware
+Wi-Fi: код страны	Wi-Fi: country code
+Bluetooth: чипсет	Bluetooth: chipset
+Bluetooth: прошивка	Bluetooth: firmware
+Bluetooth: шина	Bluetooth: bus
+Bluetooth: адрес	Bluetooth: address
+Батарея (модуль)	Battery (module)
+Модель ячейки	Cell model
+Прошивка контроллера	Controller firmware
+Ревизия платы	Board revision
+Ревизия ячеек	Cell revision
+Дата производства	Manufacture date
+Первое использование	First use
+Партия сборки	Assembly lot
+Камеры и звук	Cameras and audio
+Камера	Camera
+Аудио	Audio
+Версии прошивок	Firmware versions
+Системная прошивка (iBoot)	System firmware (iBoot)
+Загрузчик ОС	OS loader
+Сборка macOS	macOS build
+Контроллер батареи	Battery controller
+SSD-контроллер	SSD controller
+system_profiler не ответил - часть паспорта недоступна	system_profiler did not respond, part of the passport is unavailable
+Накопитель: {}	Drive: {}
+Производитель контроллера	Controller maker
+Контроллер	Controller
+Прошивка	Firmware
+Версия NVMe	NVMe version
+Интерфейс	Interface
+Состояние NAND	NAND state
+Производитель NAND	NAND maker
+, контроллер сообщает «{}»	, controller reports "{}"
+Маркировка NAND	NAND marking
+Тип ячеек	Cell type
+Каналов (шин)	Channels (buses)
+Кристаллов NAND	NAND dies
+Размер страницы	Page size
+Страниц в блоке (TLC / SLC)	Pages per block (TLC / SLC)
+Блоков на конец ресурса	Blocks at end of life
+Chip ID контроллера	Controller Chip ID
+Версия MSP	MSP version
+Шифрование	Encryption
+Ёмкость	Capacity
+Графика	Graphics
+Ядер GPU	GPU cores
+Драйвер	Driver
+Восстановлений GPU (сбоев)	GPU recoveries (faults)
+Дисплей	Display
+Дисплей: {}	Display: {}
+Матрица	Panel
+Vendor ID панели	Panel Vendor ID
+Product ID панели	Panel Product ID
+Серийный номер панели	Panel serial number
+Дата производства панели	Panel manufacture date
+неделя {}, {}	week {}, {}
+Подключение	Connection
+Производитель панели (OUI)	Panel maker (OUI)
+Порты и разъёмы	Ports and connectors
+подключений за всё время: {}	connections in total: {}
+ОБНАРУЖЕНА ЖИДКОСТЬ	LIQUID DETECTED
+жидкость не обнаружена	no liquid detected
+защита активна	protection active
+Нет данных	No data
+Жидкость в разъёме {}	Liquid in port {}
+Датчик LDCM фиксирует влагу на контактах. Не подключайте зарядку до просушки - риск коррозии и КЗ по линии VBUS.	The LDCM sensor detects moisture on the contacts. Do not connect the charger until dry: risk of corrosion and a VBUS short.
+нет контроллера	no controller
+Интерфейсы	Interfaces
+принято {}, отправлено {}, ошибок приёма {} / передачи {}	received {}, sent {}, errors in {} / out {}
+Ошибки на сетевых интерфейсах	Errors on network interfaces
+{}. Для проводной сети - кабель, разъём или порт роутера; для Wi-Fi - помехи или антенна.	{}. For wired: the cable, connector or router port. For Wi-Fi: interference or the antenna.
+Качество сигнала	Signal quality
+Шлюз (роутер)	Gateway (router)
+{} через {}	{} via {}
+маршрута по умолчанию нет - сеть не подключена	no default route, the network is not connected
+потери {}% ({} из {}), задержка {}, макс {}, разброс {}	loss {}% ({} of {}), latency {}, max {}, jitter {}
+{} мс	{} ms
+До роутера	To router
+До интернета ({})	To internet ({})
+нет ответа (или вывод ping не распознан)	no reply (or ping output not recognized)
+не разрешается: {}	does not resolve: {}
+Что проверяется	What is checked
+ping до роутера (10 пакетов) и до {} (5 пакетов), разрешение имени apple.com	ping to the router (10 packets) and to {} (5 packets), resolving apple.com
+Потери пакетов до роутера: {}%	Packet loss to the router: {}%
+Проблема в локальной сети: радиоканал (сигнал, помехи, антенна), кабель или сам роутер. Интернет-провайдер тут ни при чём.	The problem is in the local network: radio (signal, interference, antenna), the cable or the router itself. The provider is not involved.
+Потери пакетов до интернета: {}%	Packet loss to the internet: {}%
+До роутера потерь нет - смотрите роутер или провайдера.	No loss to the router: check the router or the provider.
+Интернет есть, но DNS не работает	Internet works but DNS does not
+Сайты по адресам доступны, по именам - нет. Проверьте DNS-серверы, VPN и фильтры трафика.	Sites open by address but not by name. Check DNS servers, VPN and traffic filters.
+не подключено к сети	not connected to a network
+Стандарт	Standard
+Канал	Channel
+Скорость соединения	Link speed
+{} Мбит/с	{} Mbit/s
+Защита	Security
+отличный	excellent
+хороший	good
+средний	fair
+слабый	weak
+очень слабый	very weak
+Сигнал/шум (SNR)	Signal/noise (SNR)
+{} дБ	{} dB
+{} dBm - недостоверно (драйвер отдал невозможное значение), SNR не считается	{} dBm, unreliable (the driver reported an impossible value), SNR not calculated
+Слабый Wi-Fi: {} dBm, SNR {} дБ	Weak Wi-Fi: {} dBm, SNR {} dB
+Слабый Wi-Fi: {} dBm	Weak Wi-Fi: {} dBm
+Если компьютер в 1-3 метрах от роутера, а сигнал слабее -60 dBm - подозрение на антенну или её кабель (частая проблема после вскрытия или замены дисплея). Сравните с другим устройством в том же месте.	If the computer is 1-3 meters from the router and the signal is below -60 dBm, suspect the antenna or its cable (common after opening the device or replacing the display). Compare with another device in the same spot.
+Тепло и питание	Heat and power
+Тепловое состояние	Thermal state
+умеренное (fair) - система может слегка снижать частоты	moderate (fair), the system may lower clocks slightly
+серьёзное (serious) - идёт троттлинг	serious, throttling
+критическое (critical) - сильный троттлинг, риск перегрева	critical, heavy throttling, risk of overheating
+Уровень давления ядра (raw)	Kernel pressure level (raw)
+Тепловое давление: {}	Thermal pressure: {}
+Система снижает производительность, чтобы остыть. Проверьте нагрузку и вентиляцию.	The system lowers performance to cool down. Check the load and ventilation.
+Не удалось прочитать уровень теплового давления	Could not read the thermal pressure level
+Температурные датчики не найдены	Temperature sensors not found
+Температуры (сводка)	Temperatures (summary)
+макс {} °C, среднее {} °C, датчиков {}	max {} °C, average {} °C, sensors {}
+Температура выше комфортной. Длительная работа в таком режиме - троттлинг и ускоренный износ.	Temperature is above comfortable. Long use like this means throttling and faster wear.
+Статус	Status
+не обнаружена (настольный Mac)	not found (desktop Mac)
+Не удалось прочитать свойства AppleSmartBattery	Could not read AppleSmartBattery properties
+от сети, заряжена	on AC power, charged
+от сети, заряд приостановлен (оптимизация)	on AC power, charging paused (optimization)
+работает от батареи	on battery
+{}%  ({} из {} мА·ч)	{}%  ({} of {} mAh)
+{} мА·ч	{} mAh
+{} из {} расчётных	{} of {} rated
+{} В	{} V
+{} А, {} Вт ({})	{} A, {} W ({})
+заряд	charge
+Батарея: история за весь срок	Battery: lifetime history
+Макс. температура	Max temperature
+Мин. температура	Min temperature
+Средняя температура	Average temperature
+Макс. напряжение	Max voltage
+Мин. напряжение	Min voltage
+Макс. ток заряда	Max charge current
+{} А	{} A
+Макс. ток разряда	Max discharge current
+Наработка батареи	Battery operating time
+{} ч	{} h
+Отключений системы	System shutdowns
+Ёмкость (мин/макс за срок)	Capacity (lifetime min/max)
+{} / {} мА·ч	{} / {} mAh
+Батарея нагревалась до {} °C	The battery has heated up to {} °C
+Перегрев - главный фактор деградации Li-ion.	Overheating is the main cause of Li-ion degradation.
+Адаптер питания	Power adapter
+Мощность	Power
+Согласовано	Negotiated
+{} В × {} А	{} V × {} A
+Батарея сообщает о постоянном отказе	The battery reports a permanent failure
+PermanentFailureStatus = 0x{}. Батарею нужно менять.	PermanentFailureStatus = 0x{}. The battery must be replaced.
+Батарея изношена: {}%	Battery is worn: {}%
+Apple рекомендует замену при ёмкости ниже 80% от расчётной.	Apple recommends replacement when capacity drops below 80% of rated.
+Батарея выработала ресурс циклов ({})	The battery has used up its cycle life ({})
+Расчётный ресурс - {} циклов.	Rated life is {} cycles.
+Никто	Nobody
+Сон системы блокируют: {}	System sleep is blocked by: {}
+Пока они держат assertion, Mac не уснёт сам - это расход батареи и нагрев в закрытой сумке.	While they hold an assertion, the Mac will not sleep by itself: battery drain and heat in a closed bag.
+- открыли крышку	- lid opened
+- клавиатура/трекпад	- keyboard/trackpad
+- таймер (запланированное пробуждение)	- timer (scheduled wake)
+- USB-устройство	- USB device
+- питание	- power
+Сон и пробуждения	Sleep and wake
+В журнале питания нет событий за неделю	No events in the power log for the week
+Журнал пуст или недоступен.	The log is empty or unavailable.
+За последние {} дн.	Last {} days
+Засыпаний	Sleeps
+Полных пробуждений	Full wakes
+Тёмных пробуждений (DarkWake)	Dark wakes (DarkWake)
+{} (~{} в сутки)	{} (~{} per day)
+{}% в час (-{}% за {} ч сна от батареи, от закрытия до открытия)	{}% per hour (-{}% over {} h of sleep on battery, from closing to opening)
+Батарея садится во сне: {}% в час	Battery drains during sleep: {}% per hour
+Норма для спящего Mac - заметно меньше 1% в час. Чаще всего будит: {}. Проверьте «Пробуждение для доступа к сети», Bluetooth-устройства и фоновые службы.	A sleeping Mac normally loses well under 1% per hour. Most frequent wake source: {}. Check "Wake for network access", Bluetooth devices and background services.
+Очень частые тёмные пробуждения: ~{} в сутки	Very frequent dark wakes: ~{} per day
+Mac постоянно просыпается в фоне - это расход батареи и нагрев в закрытом состоянии.	The Mac keeps waking in the background: battery drain and heat while closed.
+Почему просыпался	Wake reasons
+полных {}, тёмных {}	full {}, dark {}
+Кто заказывает пробуждения	Who requests wakes
+Драйверы, тормозящие пробуждение (макс. задержка)	Drivers that slow down wake (max delay)
+Драйвер «{}» задерживает пробуждение на {} мс	Driver "{}" delays wake by {} ms
+Долгое пробуждение или «чёрный экран» после открытия крышки часто связаны с таким драйвером или его устройством.	A slow wake or a black screen after opening the lid is often caused by such a driver or its device.
+Сбои сна/пробуждения	Sleep/wake failures
+сбой	failure
+Сбои сна или пробуждения: {}	Sleep or wake failures: {}
+Драйверы и автозапуск	Drivers and startup
+Не удалось получить список загруженных kext	Could not get the list of loaded kexts
+Расширения ядра (kext)	Kernel extensions (kext)
+Загружено всего	Loaded in total
+Загружено сторонних kext: {}	Third-party kexts loaded: {}
+{}. Код сторонних производителей в ядре - частая причина паник и зависаний; на Apple Silicon он требует пониженного уровня безопасности.	{}. Third-party kernel code is a common cause of panics and freezes; on Apple Silicon it requires reduced security.
+Системные расширения	System extensions
+Нет	None
+Системные расширения ждут действия пользователя	System extensions are waiting for user action
+{}: установлены, но не активированы. Одобрите их в настройках или удалите приложение.	{}: installed but not activated. Approve them in settings or remove the app.
+78 (EX_CONFIG - ошибка конфигурации)	78 (EX_CONFIG, configuration error)
+126 (нет прав на запуск)	126 (no permission to run)
+127 (программа не найдена)	127 (program not found)
+{} (убит сигналом {})	{} (killed by signal {})
+Службы системы (LaunchDaemons)	System services (LaunchDaemons)
+Агенты всех пользователей	Agents for all users
+Мои агенты (~/Library/LaunchAgents)	My agents (~/Library/LaunchAgents)
+Пусто	Empty
+работает, PID {}	running, PID {}
+загружена, не запущена	loaded, not running
+отключена	disabled
+не загружена	not loaded
+при входе	at login
+перезапуск	restarts
+код выхода {}	exit code {}
+ПРОГРАММА ОТСУТСТВУЕТ	PROGRAM IS MISSING
+{} (код {})	{} (code {})
+Осиротевших элементов автозапуска: {}	Orphaned startup items: {}
+Программа удалена, а задание launchd осталось - оно спамит ошибками в системный журнал. Удалите plist: {}	The app was removed but its launchd job remains and fills the system log with errors. Delete the plist: {}
+Службы завершаются с ошибкой: {}	Services exit with an error: {}
+Диски и SMART	Disks and SMART
+SMART пока не реализован для этой ОС	SMART is not available for this OS yet
+Показаны только тома.	Only volumes are shown.
+Список томов: {}	Volume list: {}
+Тома	Volumes
+свободно {} из {} ({}%){}	free {} of {} ({}%){}
+, съёмный	, removable
+Мало места на {}	Low space on {}
+Свободно {} ({}%). Системе нужно место под своп, кэши и обновления; при <10% растёт износ SSD и падает скорость.	Free {} ({}%). The system needs room for swap, caches and updates; below 10% SSD wear grows and speed drops.
+NVMe-накопители с SMART не найдены	No NVMe drives with SMART found
+SATA/USB-диски пока не поддерживаются.	SATA/USB drives are not supported yet.
+{}% (порог {}%)	{}% (threshold {}%)
+Команд чтения / записи	Read / write commands
+Время занятости контроллера	Controller busy time
+Записей в журнале ошибок	Error log entries
+Минут выше warning-температуры	Minutes above warning temperature
+Минут выше critical-температуры	Minutes above critical temperature
+Полных перезаписей объёма	Full capacity rewrites
+Запись в среднем	Average writes
+{} за 24 ч активной работы	{} per 24 h of active use
+{}: интенсивная запись	{}: heavy writing
+Записано {} - ~{} на каждые 24 часа активной работы. Типичная причина - своп при нехватке ОЗУ и кэши браузеров/стриминга. Пока износ {}%, но ресурс расходуется быстрее среднего.	Written {}, ~{} per 24 hours of active use. Typical cause: swap due to low RAM and browser/streaming caches. Wear is {}% so far, but it is being used up faster than average.
+{}: износ {}%	{}: wear {}%
+Накопитель исчерпал большую часть ресурса записи. Сделайте резервную копию.	The drive has used most of its write endurance. Make a backup.
+{}: мало резервных блоков ({}%)	{}: few spare blocks left ({}%)
+Контроллер подменяет сбойные ячейки резервом; когда он кончится, диск станет только для чтения.	The controller replaces failed cells with spares; when they run out, the drive becomes read-only.
+{}: {} ошибок носителя	{}: {} media errors
+Неисправимые ошибки целостности данных. Проверьте резервные копии.	Uncorrectable data integrity errors. Check your backups.
+{}: частые некорректные выключения	{}: frequent unsafe shutdowns
+{} из {} включений завершились без корректного отключения питания (зависания, принудительное выключение, севшая батарея).	{} of {} power cycles ended without a clean power-off (freezes, forced shutdown, drained battery).
+{}: работал при критической температуре	{}: ran at critical temperature
+{} минут суммарно.	{} minutes in total.
+Система	System
+Ядро	Kernel
+Загружена	Booted
+Очередь на процессор переполнена	CPU queue is overloaded
+Load average за 5 минут {} при {} ядрах: задачи ждут процессорного времени.	5-minute load average {} with {} cores: tasks are waiting for CPU time.
+Всего	Total
+Больше всего памяти	Top memory users
+{} занимает {}% памяти	{} uses {}% of memory
+PID {}, {}. Если это не ожидаемо - возможна утечка памяти.	PID {}, {}. If this is unexpected, it may be a memory leak.
+Больше всего процессора	Top CPU users
+Процессы	Processes
+Зомби	Zombies
+{} зомби-процессов	{} zombie processes
+Завершённые процессы, которых не забрал родитель. Обычно признак бага в приложении-родителе.	Finished processes not reaped by their parent. Usually a bug in the parent app.
+Модель Mac	Mac model
+Сборка	Build
+Ядра P / E	P / E cores
+Последний запуск и выключение	Last startup and shutdown
+Причина загрузки	Boot reason
+Причина прошлого выключения	Previous shutdown reason
+Причина последнего пробуждения	Last wake reason
+Последний сон	Last sleep
+Последнее пробуждение	Last wake
+Прошлое выключение - паника ядра	Previous shutdown: kernel panic
+kern.shutdownreason = «{}». Подробности в разделе «Сбои».	kern.shutdownreason = "{}". Details are in "Crashes".
+Прошлое выключение - перегрев	Previous shutdown: overheating
+Прошлое выключение - пропало питание	Previous shutdown: power loss
+kern.shutdownreason = «{}»: просадка напряжения или севшая батарея.	kern.shutdownreason = "{}": voltage drop or a drained battery.
+Прошлый сброс выполнен через watchdog	The last reset was made by the watchdog
+kern.shutdownreason = «{}». На Apple Silicon сторожевой таймер используется и при обычной перезагрузке, но если рядом есть паника или зависание выключения (раздел «Сбои») - система зависала.	kern.shutdownreason = "{}". On Apple Silicon the watchdog is also used for a normal restart, but if there is a panic or a shutdown stall nearby (see "Crashes"), the system was frozen.
+нормальное	normal
+повышенное (warn)	elevated (warn)
+критическое	critical
+неизвестно	unknown
+Давление памяти: {}	Memory pressure: {}
+macOS сжимает память и выгружает её в своп. Это главный источник «тормозов» на Mac с малым объёмом ОЗУ. Закройте самые прожорливые процессы (список ниже).	macOS compresses memory and moves it to swap. This is the main source of slowness on Macs with little RAM. Close the hungriest processes (listed below).
+{} из {}{}	{} of {}{}
+(зашифрован)	(encrypted)
+Своп больше половины ОЗУ	Swap is over half of RAM
+Используется {} свопа. Это постоянная запись на SSD и износ накопителя.	{} of swap in use. That means constant SSD writes and wear.
+скрыто	hidden
+== Сводка ==	== Summary ==
+{} Проблем не найдено	{} No problems found
+{} ошибка сбора: {}	{} collection error: {}
+исправны	healthy
+узел	issue
+узла	issues
+узлов	issues
+готов	ready
+ограничено	limited
+нужен root	needs root
+нужно устройство	needs a device
+нет на платформе	not on this platform
+в разработке	in development
+Диагностика	Diagnostics
+Прошивки и дампы	Firmware and dumps
+Внешние устройства	External devices
+Для Linux в разработке	In development for Linux
+SoC, память и её производитель, SSD и NAND (производитель кристаллов, тип ячеек), GPU, дисплей, порты, беспроводные модули, все версии прошивок, серийные номера.	SoC, memory and its maker, SSD and NAND (die maker, cell type), GPU, display, ports, wireless modules, all firmware versions, serial numbers.
+Базовые данные; детальный паспорт для этой ОС в разработке	Basic data; a detailed passport for this OS is in development
+Система и память	System and memory
+Давление памяти, своп, процессы, причины загрузки и выключения.	Memory pressure, swap, processes, boot and shutdown reasons.
+SMART NVMe напрямую из контроллера: износ, резерв, ошибки, некорректные выключения.	NVMe SMART straight from the controller: wear, spare, errors, unsafe shutdowns.
+Паники ядра, падения, зависания выключения с поиском виновника.	Kernel panics, crashes, shutdown stalls and what caused them.
+Датчики, троттлинг, батарея с историей за весь срок, адаптер, блокировки сна.	Sensors, throttling, battery with lifetime history, adapter, sleep blockers.
+Сторонние драйверы, системные расширения, службы автозапуска и их ошибки.	Third-party drivers, system extensions, startup services and their errors.
+Функциональная проверка через контроллер порта: CC1/CC2 и ориентация, USB2/USB3-линии, PD-контракт, перегрузки по току (КЗ), просадка по силовой цепи, датчик жидкости. Не измерительный прибор - ищет КЗ и обрывы.	Functional check through the port controller: CC1/CC2 and orientation, USB2/USB3 lines, PD contract, overcurrent (shorts), voltage drop, liquid sensor. Not a measuring tool, it looks for shorts and opens.
+Зависит от модели: на Mac с T2 часть данных недоступна	Depends on the model: on T2 Macs some data is unavailable
+Через /sys/class/typec, если есть драйвер UCSI/TCPM; без счётчиков перегрузок и датчика жидкости	Through /sys/class/typec if a UCSI/TCPM driver exists; no overcurrent counters or liquid sensor
+Определяется наличие UCSI-контроллера; детальная проверка - в IrisOS/Linux live, иначе внешний тестер	Detects whether a UCSI controller exists; the detailed check is in IrisOS/Linux live, otherwise use an external tester
+Используйте внешний тестер порта	Use an external port tester
+Ошибки интерфейсов, потери и задержка до роутера и интернета, DNS; для Wi-Fi - сигнал, шум, SNR, канал и скорость (слабый сигнал у роутера - подозрение на антенну).	Interface errors, loss and latency to the router and the internet, DNS; for Wi-Fi: signal, noise, SNR, channel and speed (a weak signal near the router points to the antenna).
+Без данных радиоканала Wi-Fi; связь, потери и ошибки интерфейсов работают	No Wi-Fi radio data; connectivity, loss and interface errors work
+Что можно сделать с найденными проблемами: шаги, безопасные действия по кнопке с возможностью отката, команды для администратора. Может помочь не на 100%.	What can be done about the problems found: steps, safe one-click actions with undo, administrator commands. May not help 100%.
+Из журнала питания: почему и как часто система просыпалась, расход батареи во сне, драйверы, тормозящие пробуждение, кто заказывает пробуждения, сбои сна.	From the power log: why and how often the system woke, battery drain during sleep, drivers that slow down wake, who requests wakes, sleep failures.
+Мониторинг в реальном времени	Real-time monitoring
+Графики CPU, памяти, GPU, температур, мощности, диска и сети; запись сессии в CSV.	Charts of CPU, memory, GPU, temperatures, power, disk and network; session recording to CSV.
+CPU, память, диск и сеть; датчики этой ОС в разработке	CPU, memory, disk and network; sensors for this OS are in development
+Частоты и мощность кластеров	Cluster clocks and power
+Частоты P/E-ядер и GPU, мощность SoC по доменам.	P/E core and GPU clocks, SoC power by domain.
+Источник - powermetrics, требует sudo	Source is powermetrics, requires sudo
+В разработке	In development
+Паттерны уровня memtest: адрес-в-адресе, moving inversions, walking 1/0, modulo-20, случайные данные. Карта сбойных битов по линиям данных.	memtest-grade patterns: address in address, moving inversions, walking 1/0, modulo-20, random data. Failing bit map by data lines.
+Тестируется память, выделенная ОС процессу; физический адрес сбоя недоступен (на Apple Silicon нет загрузочного режима)	Tests the memory the OS gives to the process; the physical address of a fault is unavailable (Apple Silicon has no boot mode for it)
+Без root нельзя получить физический адрес сбоя (/proc/self/pagemap)	Without root the physical address of a fault is unavailable (/proc/self/pagemap)
+Тестируется память, выделенная ОС процессу. Полное покрытие - в IrisOS	Tests the memory the OS gives to the process. Full coverage in IrisOS
+Тест видеопамяти (в духе MATS)	VRAM test (MATS style)
+Паттерны по всему доступному объёму видеопамяти через вычислительные шейдеры (Metal / Vulkan / DX12), проверка на самом GPU, карта сбойных битов и блоков. Перед тестом - самопроверка детектора.	Patterns over all available VRAM using compute shaders (Metal / Vulkan / DX12), checked on the GPU itself, map of failing bits and blocks. The detector tests itself first.
+Память GPU общая с ОЗУ: тестируется объём, который драйвер выделил GPU	GPU memory is shared with RAM: the test covers what the driver gave to the GPU
+Точный объём VRAM драйвер не сообщает - задайте размер; работает с NVIDIA, AMD и Intel	The driver does not report the exact VRAM size, set it manually; works with NVIDIA, AMD and Intel
+Стабильность CPU	CPU stability test
+Все ядра считают задачи с известным ответом (АЛУ, FMA, SIMD, кэш) и сверяют результат побитно: любая ошибка означает нестабильность. Параллельно пишется температура и троттлинг.	All cores solve problems with known answers (ALU, FMA, SIMD, cache) and compare results bit by bit: any error means instability. Temperature and throttling are recorded in parallel.
+macOS не даёт привязать поток к конкретному ядру - ошибка видна по номеру потока	macOS cannot pin a thread to a specific core, errors are shown by thread number
+Поверхность SSD/HDD (чтение)	SSD/HDD surface (read)
+Неразрушающее чтение всего накопителя с графиком скорости по зонам и списком медленных/нечитаемых участков.	Non-destructive read of the whole drive with a speed chart by zones and a list of slow/unreadable areas.
+Чтение сырого устройства требует прав администратора	Reading a raw device requires administrator rights
+Версии всех прошивок	All firmware versions
+Загрузчик, SSD, контроллеры питания и USB-C, Wi-Fi/Bluetooth, батарея.	Bootloader, SSD, power and USB-C controllers, Wi-Fi/Bluetooth, battery.
+Дамп BIOS/UEFI изнутри	BIOS/UEFI dump from inside
+Чтение SPI-флеш через чипсет (flashrom internal), проверка, логи (ACPI, SMBIOS, журналы ошибок).	Reading the SPI flash through the chipset (flashrom internal), verification, logs (ACPI, SMBIOS, error logs).
+У Apple Silicon нет BIOS: загрузчик iBoot и SEP закрыты Apple. Доступны версии прошивок и логи	Apple Silicon has no BIOS: iBoot and SEP are closed by Apple. Firmware versions and logs are available
+Возможно через DirectHW + flashrom, требует отключения SIP	Possible with DirectHW + flashrom, requires SIP to be off
+flashrom internal требует root	flashrom internal requires root
+Требует подписанного драйвера ядра	Requires a signed kernel driver
+Прошивка видеокарты (VBIOS)	Graphics card firmware (VBIOS)
+Дамп VBIOS, версия, проверка подписи; активная прошивка при двойном BIOS.	VBIOS dump, version, signature check; the active firmware on dual-BIOS cards.
+Встроенный GPU Apple не имеет отдельной VBIOS	Apple integrated GPU has no separate VBIOS
+Linux: /sys/bus/pci/.../rom, Windows: через драйвер	Linux: /sys/bus/pci/.../rom, Windows: through the driver
+SPD модулей памяти	Memory module SPD
+Производитель чипов DRAM, партномер, тайминги, XMP/EXPO из EEPROM модулей.	DRAM chip maker, part number, timings, XMP/EXPO from module EEPROM.
+Память распаяна в корпусе SoC, SPD нет. Производитель и тип показаны в паспорте	Memory is soldered in the SoC package, no SPD. Maker and type are shown in the passport
+Через i2c (ee1004/spd5118)	Through i2c (ee1004/spd5118)
+Программатор SPI (CH341A и др.)	SPI programmer (CH341A etc.)
+Чтение, проверка и запись микросхем BIOS с платы, в том числе с неработающей.	Reading, verifying and writing BIOS chips, including from a dead board.
+Через libflashrom - следующий этап. Устройство: CH341A, FT2232H, Raspberry Pi Pico (serprog)	Through libflashrom, next stage. Device: CH341A, FT2232H, Raspberry Pi Pico (serprog)
+Mac в режиме DFU	Mac in DFU mode
+Подключённый кабелем Mac в DFU: ECID, CPID, board-id, состояние - даже если он не загружается.	A Mac in DFU connected by cable: ECID, CPID, board-id, state, even if it does not boot.
+Через USB - следующий этап	Over USB, next stage
+UART / POST-карты	UART / POST cards
+Лог загрузки с UART платы, коды POST-карт с USB-выходом.	Boot log from the board's UART, codes from POST cards with USB output.
+Следующий этап	Next stage
+Измерительные приборы	Measuring instruments
+USB-мультиметры, USB-C PD-тестеры, лабораторные блоки питания, логические анализаторы (через sigrok).	USB multimeters, USB-C PD testers, lab power supplies, logic analyzers (through sigrok).
+Готово	Ready
+Собираю данные о системе...	Collecting system data...
+, датчики обновляются	, sensors are updating
+разделы	sections
+прокрутка	scroll
+обновить	refresh
+выход	exit
+Найдено:	Found:
+{} критичных	{} critical
+{} предупреждений	{} warnings
+{} заметок	{} notes
+(отчёт от {})	(report from {})
+Проблем не найдено. Система в порядке.	No problems found. The system is fine.
+ошибка сбора: {}	collection error: {}
+Б	B
+КБ	KB
+ГБ	GB
+ТБ	TB
+ПБ	PB
+{} Б	{} B
+{} ч {} мин	{} h {} min
+{} дн {} ч	{} d {} h
+Графика и видеопамять	Graphics and VRAM
+Питание и батарея	Power and battery
+Охлаждение	Cooling
+Система и ПО	System and software
+исправно	healthy
+исправно, есть замечания	healthy, with notes
+требует внимания	needs attention
+неисправность	faulty
+Состояние узлов	Component status
+{} - {} (не хватает объёма, модули исправны)	{} - {} (not enough memory, the modules are fine)
+Обнаружены неисправности	Faults found
+Устройство работает, есть узлы, требующие внимания	The device works, some components need attention
+Неисправностей не обнаружено	No faults found
+Все проверенные узлы в норме.	All tested components are fine.
+PowerShell не запустился: {}	PowerShell did not start: {}
+PowerShell не ответил за 60 секунд	PowerShell did not respond in 60 seconds
+PowerShell вернул пустой ответ	PowerShell returned nothing
+Производитель	Manufacturer
+Артикул (SKU)	SKU
+Материнская плата и BIOS	Motherboard and BIOS
+Производитель платы	Board maker
+Плата	Board
+Ревизия	Revision
+Серийный номер платы	Board serial number
+Производитель BIOS	BIOS maker
+Дата BIOS	BIOS date
+включён	on
+выключен	off
+Сокет	Socket
+Ядра / потоки	Cores / threads
+Базовая частота	Base clock
+{} МГц	{} MHz
+Кэш L2	L2 cache
+Кэш L3	L3 cache
+слот	slot
+{}: {} из {} МГц	{}: {} of {} MHz
+Память работает медленнее своей частоты	Memory runs below its rated speed
+{}. Обычно не включён профиль XMP/EXPO в BIOS.	{}. Usually the XMP/EXPO profile is off in BIOS.
+Чип GPU	GPU chip
+Версия драйвера	Driver version
+Версия VBIOS	VBIOS version
+Название	Name
+Производитель панели	Panel maker
+Год выпуска	Year made
+Сетевые адаптеры	Network adapters
+драйвер {}	driver {}
+Windows не показала ни одного накопителя	Windows reported no drives
+исправен	healthy
+предупреждение	warning
+неисправен	faulty
+Состояние по данным Windows	Status according to Windows
+Шина	Bus
+Износ (по данным Windows)	Wear (according to Windows)
+Неисправимых ошибок	Uncorrectable errors
+{}: диск неисправен по данным Windows	{}: Windows reports the drive as failing
+Сразу сделайте резервную копию. Накопитель под замену.	Make a backup right now. The drive must be replaced.
+Неисправимые ошибки чтения или записи. Проверьте резервные копии.	Uncorrectable read or write errors. Check your backups.
+SMART предсказывает отказ: накопитель неисправен	SMART predicts failure: the drive is faulty
+Ошибки в журнале за 30 дней	Log errors for 30 days
+Ошибки съёмного накопителя: {}	Removable drive errors: {}
+Обычно это флешка, вынутая без отключения. Если флешку так не вынимали, проверьте её.	Usually a flash drive removed without ejecting. If you did not do that, check the drive.
+Ошибки диска в журнале: {}	Disk errors in the log: {}
+{}. Проверьте кабель и разъём накопителя, затем сам накопитель.	{}. Check the drive's cable and connector, then the drive itself.
+Подробный SMART виден только администратору	Detailed SMART is visible to administrators only
+Запустите Iris от имени администратора, чтобы увидеть износ, температуру и наработку.	Run Iris as administrator to see wear, temperature and power-on hours.
+драйвер	driver
+ошибка памяти	memory error
+сбой драйвера или системы	driver or system fault
+драйвер или оперативная память	driver or RAM
+ошибка диска	disk error
+накопитель и его кабель	drive and its cable
+драйвер, который не уходит в сон	a driver that does not go to sleep
+системные файлы или накопитель	system files or the drive
+аппаратная ошибка (WHEA)	hardware error (WHEA)
+процессор, память, питание, разгон	CPU, memory, power, overclocking
+сбой видеокарты	graphics card fault
+видеокарта и её драйвер	graphics card and its driver
+драйвер накопителя или прошивка SSD	drive driver or SSD firmware
+повреждение ядра	kernel corruption
+драйверы и оперативная память	drivers and RAM
+За 30 дней	Last 30 days
+Синие экраны (BSOD)	Blue screens (BSOD)
+Аварийные выключения	Abnormal shutdowns
+Аппаратные ошибки (WHEA)	Hardware errors (WHEA)
+Сбои видеодрайвера	Graphics driver faults
+Падения программ	App crashes
+Зависания программ	App hangs
+Файлов минидампа	Minidump files
+Синие экраны	Blue screens
+0x{} {}, проверить: {}	0x{} {}, check: {}
+0x{} ({}): проверить {}	0x{} ({}): check {}
+{} за 30 дней	{} in 30 days
+синий экран	blue screen
+синих экрана	blue screens
+синих экранов	blue screens
+Аварийных выключений: {}	Abnormal shutdowns: {}
+Компьютер выключился без завершения работы: пропало питание, перегрев, зависание или удержание кнопки.	The computer turned off without shutting down: power loss, overheating, a freeze or the power button held.
+Аппаратных ошибок (WHEA): {}	Hardware errors (WHEA): {}
+Видеодрайвер переставал отвечать: {}	Graphics driver stopped responding: {}
+Проверьте температуру видеокарты, её питание и драйвер.	Check the graphics card's temperature, power and driver.
+, модуль {}	, module {}
+, код {}	, code {}
+{} раз, последний {}{}{}	{} times, last {}{}{}
+Сбойный модуль: {}	Faulting module: {}
+зона	zone
+Датчик платы {}	Board sensor {}
+Троттлинг	Throttling
+идёт, частоты снижены	active, clocks lowered
+Тепловое давление: идёт троттлинг	Thermal pressure: throttling
+Что это	What is this
+датчики платы (ACPI), температуру ядер процессора Windows не отдаёт	board sensors (ACPI), Windows does not report CPU core temperature
+Датчики	Sensors
+Windows не отдаёт температуры на этом компьютере	Windows does not report temperatures on this computer
+Почистите охлаждение, проверьте вентиляторы и термопасту.	Clean the cooling, check the fans and thermal paste.
+батареи нет (настольный компьютер)	no battery (desktop computer)
+{}%  ({} из {} Вт·ч)	{}%  ({} of {} Wh)
+{} Вт·ч	{} Wh
+Ёмкость заметно ниже расчётной, батарею пора менять.	Capacity is well below rated, time to replace the battery.
+-{} Вт (разряд)	-{} W (discharge)
++{} Вт (заряд)	+{} W (charge)
+Питание	Power
+Схема	Plan
+За последние 7 дней	Last 7 days
+Пробуждений	Wakes
+Быстрый запуск	Fast startup
+кнопка питания	power button
+возврат из S4	return from S4
+крышка	lid
+устройство	device
+таймер	timer
+причина неизвестна	unknown reason
+не настроено	not configured
+не запускается	does not start
+не хватает ресурсов	not enough resources
+нужна перезагрузка	restart required
+нет драйвера	no driver
+драйвер не загружается	driver does not load
+сообщило о сбое (часто неисправно железо)	reported a fault (often bad hardware)
+сейчас не подключено	not connected right now
+драйвер без подписи	unsigned driver
+ошибка	error
+Устройства с ошибками	Devices with errors
+Неизвестное устройство	Unknown device
+Устройств с ошибкой драйвера: {}	Devices with driver errors: {}
+Автозапуск	Startup items
+{} (ПРОГРАММА ОТСУТСТВУЕТ)	{} (PROGRAM IS MISSING)
+Программа удалена, а запись осталась: {}	The program was removed but its entry remains: {}
+Службы с ошибкой	Services with errors
+код {}	code {}
+Драйверы без подписи	Unsigned drivers
+паник	kernel panics
+паник ядра	kernel panics
+паники ядра	kernel panics
+паника ядра	kernel panic
+мес	mo
+Итоги	Results
+Сформировано Iris {}, {}. Функциональные проверки (порты, датчики) - не метрологические измерения.	Generated by Iris {}, {}. Functional checks (ports, sensors) are not metrological measurements.
+Гц	Hz
+мс	ms
+мин	min
+Мбит/с	Mbit/s
+Гбит/с	Gbit/s
+дБ	dB
+мА·ч	mAh
+Вт·ч	Wh
+ГГц	GHz
+МГц	MHz
+мОм	mOhm
+МБ/с	MB/s
+ГБ/с	GB/s
+А	A
+В	V
+ч	h
+дн	d
+из	of
+зависал {}	hung {}
+{} зависал {}	{} hung {}
+код	code
+ядер	cores
+батарея	battery
+последний	last
+Язык	Language
+Проблем не найдено	No problems found
+Графический интерфейс (по умолчанию)	Desktop app (default)
+Интерфейс в терминале	Terminal interface
+Тест оперативной памяти без интерфейса	RAM test without the interface
+Объём в мегабайтах (по умолчанию - почти вся доступная память)	Size in megabytes (default: almost all available memory)
+Число проходов	Number of passes
+Включить тест удержания заряда с паузой N секунд	Enable the charge retention test with a pause of N seconds
+Тест видеопамяти (в духе MATS) через вычислительные шейдеры	VRAM test (MATS style) using compute shaders
+Номер GPU из списка (по умолчанию - первый аппаратный)	GPU number from the list (default: first hardware GPU)
+Объём в мегабайтах	Size in megabytes
+Тест удержания заряда с паузой N секунд	Charge retention test with a pause of N seconds
+Только показать список GPU	Only show the GPU list
+Тест стабильности CPU с проверкой результатов вычислений	CPU stability test with verified computations
+Длительность, секунд	Duration, seconds
+Потоков (по умолчанию - все логические ядра)	Threads (default: all logical cores)
+Сравнить два JSON-снимка «до/после» (iris report --json -o снимок.json)	Compare two JSON snapshots, before and after (iris report --json -o snapshot.json)
+Вывести HTML	Output HTML
+Записать в файл	Write to a file
+Полная диагностика для сервиса: все разделы + тесты ОЗУ, видеопамяти и CPU -> акт (HTML + JSON)	Full service diagnostics: all sections + RAM, VRAM and CPU tests -> report (HTML + JSON)
+Номер заказа	Order number
+Быстрый режим: короткие тесты (~2 мин вместо ~6)	Quick mode: short tests (~2 min instead of ~6)
+Куда сохранить акт (.html; рядом будет .json для сравнения «до/после»)	Where to save the report (.html; a .json for comparison is saved next to it)
+Что можно исправить и как	What can be fixed and how
+Отчёт для разработчика на рабочий стол, без личных данных	Report for the developer on the desktop, without personal data
+Каталог инструментов и их доступность на этой системе	Tool catalog and what is available on this system
+Функциональная проверка портов USB-C	Functional check of USB-C ports
+Следить за изменениями (подключение, ориентация, линии, PD)	Watch for changes (connection, orientation, lines, PD)
+Отчёт в терминал или файл	Report to the terminal or a file
+Модули через запятую: system, storage, crashes, power, startup (по умолчанию все)	Modules separated by commas: system, storage, crashes, power, startup (default: all)
+Вывести JSON вместо текста	Output JSON instead of text
+HTML-отчёт для клиента (удобно с -o отчёт.html)	HTML report for the customer (use with -o report.html)
+Записать в файл вместо стандартного вывода	Write to a file instead of standard output
+Список доступных модулей	List of available modules
+Язык: ru, en, uwu-ru, uwu-en	Language: ru, en, uwu-ru, uwu-en
+версия {}	version {}
+контроллер сообщает «{}»	controller reports "{}"
+загружена	loaded
+не запущена	not running
+запланированное пробуждение	scheduled wake
+открыли крышку	lid opened
+клавиатура/трекпад	keyboard/trackpad
+зашифрован	encrypted
+янв.	Jan
+фев.	Feb
+мар.	Mar
+апр.	Apr
+мая.	May
+июн.	Jun
+июл.	Jul
+авг.	Aug
+сен.	Sep
+окт.	Oct
+нояб.	Nov
+дек.	Dec
+май	May
+{} (JEDEC 0x{}, контроллер сообщает «{}»)	{} (JEDEC 0x{}, controller reports "{}")
+{} падал 1 раз	{} crashed once
+{} зависал 1 раз	{} hung once
+1 раз	once
+Износ	Wear
+Умный контроллер USB-C (UCSI) не найден: у этого ноутбука порты без доступной диагностики. Используйте внешний тестер порта.	No smart USB-C controller (UCSI) found: the ports of this laptop cannot be diagnosed. Use an external port tester.
+Беспроводная сеть	Wireless network
+через	via
+модуль	module
+ВНИМАНИЕ.	ATTENTION.
+Микрофон	Microphone
+Динамики	Speakers
+Iris закрылась из-за ошибки.	Iris closed because of an error.
+Не удалось открыть окно Iris.	Could not open the Iris window.
+Подробности в файле:	Details are in the file:
+О программе	About
+Лицензия	License
+Закрыть	Close
+Все права защищены. Пользоваться можно бесплатно, распространять и изменять - только с разрешения автора.	All rights reserved. Free to use; sharing or modifying requires the author's permission.
+Давно не виделись	Long Time No See

@@ -1,0 +1,39 @@
+[package]
+name = "iris"
+version = "0.4.0"
+edition = "2024"
+description = "Iris - глубокая диагностика системы"
+authors = ["CamilaTokisaki"]
+publish = false
+license-file = "LICENSE"
+homepage = "https://github.com/CamilaTokisaki"
+
+[dependencies]
+bytemuck = "1.25.2"
+chrono = "0.4.45"
+clap = { version = "4.6.10", features = ["derive"] }
+eframe = { version = "0.37.0", features = ["glow"] }
+egui_plot = "0.38.0"
+pollster = "1.0.3"
+ratatui = "0.30.2"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+sysinfo = "0.40.4"
+wgpu = "30.0.2"
+
+[target.'cfg(windows)'.dependencies]
+log = "0.4"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+core-foundation = "0.10.1"
+core-foundation-sys = "0.8.7"
+libc = "0.2.191"
+plist = "1.10.5"
+
+[profile.release]
+lto = true
+strip = true
+codegen-units = 1
+
+[dev-dependencies]
+egui_kittest = { version = "0.37", features = ["wgpu", "snapshot", "eframe"] }
